@@ -1,10 +1,10 @@
 # Latent λ
 
-The Latent research website. Live at https://aryanma.github.io/latent/
+The Latent research website. Live at https://stephaniesgao.github.io/latent/
 
 ## Current research
 
-**[RL environments need migrations](https://aryanma.github.io/latent/blog.html)** is the site's single research article. On 357 frozen model outputs, revised SQL references changed 30 of 355 resolved reward labels while the accepted count fell by four. The article includes recorded reference comparisons and a real SQLite counterexample executed in the browser.
+**[RL environments need migrations](https://stephaniesgao.github.io/latent/blog.html)** is the site's single research article. On 357 frozen model outputs, revised SQL references changed 30 of 355 resolved reward labels while the accepted count fell by four. The article includes recorded reference comparisons and a real SQLite counterexample executed in the browser.
 
 - `experiments/reward-migrations/`: checker, evaluator, all fresh model traces, source pins, execution caches, full-database counterexample, portable regeneration CLI, and reproduction instructions.
 - `data/reward-migrations/`: public result files, 88 KiB database fixture, and downloadable reproduction archive.

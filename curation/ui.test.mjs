@@ -8,7 +8,7 @@ const root=new URL('../',import.meta.url);
 
 test('the actual playground executes, resets, changes policy, exposes evidence, and exports',async()=>{
   const html=await readFile(new URL('curation.html',root),'utf8');
-  const dom=new JSDOM(html,{url:'https://aryanma.github.io/latent/curation.html'});
+  const dom=new JSDOM(html,{url:'https://stephaniesgao.github.io/latent/curation.html'});
   globalThis.document=dom.window.document;
   const requests=[];
   globalThis.fetch=async path=>{

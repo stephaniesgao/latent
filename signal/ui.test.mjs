@@ -9,7 +9,7 @@ const root = new URL('../', import.meta.url);
 
 test('the actual page supports replay comparison, filtering, local input, safe rendering, and exports', async () => {
   const html = await readFile(new URL('signal.html', root), 'utf8');
-  const dom = new JSDOM(html, {url: 'https://aryanma.github.io/latent/signal.html?task=1'});
+  const dom = new JSDOM(html, {url: 'https://stephaniesgao.github.io/latent/signal.html?task=1'});
   globalThis.document = dom.window.document;
   globalThis.location = dom.window.location;
   const requests = [];

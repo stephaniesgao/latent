@@ -80,4 +80,4 @@ Task IDs expose the episode family, including `policy_shift`. The paired diagnos
 
 This is a training and evaluation substrate for a bounded data workflow. A passing output meets the synthetic contract. It does not establish that the dataset improves a downstream model, that the system generalizes to real enterprise data, or that RL is necessary to solve this schema. The accompanying model experiment is supervised fine-tuning on expert actions, not reinforcement learning. The environment's terminal rewards are available for future RL experiments.
 
-Read the [experiment](https://aryanma.github.io/latent/curation-environment.html), try the [interactive environment](https://aryanma.github.io/latent/curation.html), or inspect the model protocol and reproduction instructions in `model/README.md`.
+Read the [experiment](https://stephaniesgao.github.io/latent/curation-environment.html), try the [interactive environment](https://stephaniesgao.github.io/latent/curation.html), or inspect the model protocol and reproduction instructions in `model/README.md`.

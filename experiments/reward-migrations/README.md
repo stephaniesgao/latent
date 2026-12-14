@@ -1,6 +1,6 @@
 # RL environments need migrations
 
-The reproducible experiment behind [Latent's engineering post](https://aryanma.github.io/latent/blog.html).
+The reproducible experiment behind [Latent's engineering post](https://stephaniesgao.github.io/latent/blog.html).
 
 We generated one local-model answer for each of 357 tasks with unchanged inputs, froze those answers, and evaluated them against two reference editions on identical databases. **30 of 355 resolved reward pairs changed label, while the accepted count fell from 210 to 206.** Two tasks timed out and remain unresolved. This is a measurement of reference migration, not a model-training result.
 
